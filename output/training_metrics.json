@@ -1,0 +1,50 @@
+{
+  "dataset_rows": 1500,
+  "train_rows": 1200,
+  "test_rows": 300,
+  "accuracy": 0.83,
+  "precision_eligible_yes": 0.8603351955307262,
+  "recall_eligible_yes": 0.8555555555555555,
+  "confusion_matrix_labels": [
+    "No",
+    "Yes"
+  ],
+  "confusion_matrix": [
+    [
+      95,
+      25
+    ],
+    [
+      26,
+      154
+    ]
+  ],
+  "classification_report": {
+    "No": {
+      "precision": 0.7851239669421488,
+      "recall": 0.7916666666666666,
+      "f1-score": 0.7883817427385892,
+      "support": 120.0
+    },
+    "Yes": {
+      "precision": 0.8603351955307262,
+      "recall": 0.8555555555555555,
+      "f1-score": 0.8579387186629527,
+      "support": 180.0
+    },
+    "accuracy": 0.83,
+    "macro avg": {
+      "precision": 0.8227295812364375,
+      "recall": 0.8236111111111111,
+      "f1-score": 0.8231602307007709,
+      "support": 300.0
+    },
+    "weighted avg": {
+      "precision": 0.8302507040952953,
+      "recall": 0.83,
+      "f1-score": 0.8301159282932072,
+      "support": 300.0
+    }
+  },
+  "note": "Trained with scikit-learn because PySpark is not installed in this execution environment and package installation is unavailable. This is not a Spark ML model."
+}

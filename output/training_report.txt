@@ -1,0 +1,20 @@
+SCHOLARSHIP ELIGIBILITY MODEL - TRAINING REPORT
+
+Training framework: scikit-learn (NOT PySpark)
+Dataset: dataset/students.csv
+Total rows: 1500
+Training rows: 1200
+Testing rows: 300
+
+Accuracy: 0.8300
+Precision for eligible students (Yes): 0.8603
+Recall for eligible students (Yes): 0.8556
+
+Confusion matrix (rows=actual [No, Yes], columns=predicted [No, Yes]):
+[[95, 25], [26, 154]]
+
+Important:
+This is a synthetic educational dataset and its labels are illustrative.
+Do not use these predictions for actual scholarship awards.
+To satisfy the assigned Apache Spark requirement, run the PySpark script
+on a machine with PySpark installed; this saved .joblib model is not a Spark model.
